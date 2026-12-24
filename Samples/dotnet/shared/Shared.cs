@@ -8,8 +8,8 @@ namespace PayJS_Samples.Misc
     public static class Shared
     {
         // sign up at https://developer.sagepayments.com/ to get your own dev creds
-        public static string DeveloperID = "7SMmEF02WyC7H5TSdG1KssOQlwOOCagb";
-        public static string DeveloperKEY = "wtC5Ns0jbtiNA8sP";
+        public static string DeveloperID = "[Client ID]";
+        public static string DeveloperKEY = "[Client Secret]";
 
         // this is a shared test account; don't hesitate to ask us for one of your own!
         public static string MerchantID = "[Merchant ID]";
