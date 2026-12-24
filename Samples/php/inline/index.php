@@ -4,8 +4,8 @@
     $nonces = getNonces();
 
     $req = [
-        "merchantId" => $merchant['ID'],
-        "merchantKey" => $merchant['KEY'], // don't include the Merchant Key in the JavaScript initialization!
+        "merchantId" => $merchant['[Merchant ID]'],
+        "merchantKey" => $merchant['[Merchant Key]'], // don't include the Merchant Key in the JavaScript initialization!
         "requestType" => "payment",
         "orderNumber" => "Invoice" . rand(0, 1000),
         "amount" => $request['amount'],
@@ -52,11 +52,11 @@
         // we'll start by initializing the UI:
         $UI.Initialize({
             // developer:
-            clientId: "<?php echo $developer['ID']; ?>",
+            clientId: "[Client ID]",
             postbackUrl: "<?php echo $req['postbackUrl']; ?>", // you get a copy of the response here
             
             // merchant:
-            merchantId: "<?php echo $req['merchantId']; ?>",
+            merchantId: "[Merchant ID]",
             
             // security:
             authKey: "<?php echo $authKey; ?>",

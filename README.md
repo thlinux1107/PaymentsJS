@@ -35,8 +35,8 @@ Then initialize the UI:
         $UI.Initialize({
             elementId: "paymentButton",
             // identifiers (no keys!):
-            clientId: "myClientId", // https://developer.sagepayments.com/user/register
-            merchantId: "999999999997",
+            clientId: "[Client ID]", // https://developer.sagepayments.com/user/register
+            merchantId: "[Merchant ID]",
             // auth, covered later:
             authKey: "ABCD==",
             salt: "DEFG==",
@@ -74,9 +74,9 @@ Next, we're going to create an array that contains our configuration settings, p
 
 ```php
 $req = [
-   "clientId" => "7SMmEF02WyC7H5TSdG1KssOQlwOOCagb",
-   "merchantId" => "999999999997",
-   "merchantKey" => "K3QD6YWyhfD",
+   "clientId" => "[Client ID]",
+   "merchantId" => "[Merchant ID]",
+   "merchantKey" => "[Merchant Key]",
    "requestType" => "payment",
    "orderNumber" => (string)time(),
    "amount" => "1.00",
@@ -105,8 +105,8 @@ Now that we have our `authKey`, we initialize the UI with the same values:
 PayJS(['PayJS/UI'],
 function($UI) {
     $UI.Initialize({
-        clientId: "<?php echo $req['clientId'] ?>",
-        merchantId: "<?php echo $req['merchantId'] ?>",
+        clientId: "[Client ID]",
+        merchantId: "[Merchant ID]",
         requestType: "<?php echo $req['requestType'] ?>",
         orderNumber: "<?php echo $req['orderNumber'] ?>",
         amount: "<?php echo $req['amount'] ?>",

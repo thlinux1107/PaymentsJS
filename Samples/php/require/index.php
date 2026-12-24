@@ -4,8 +4,8 @@
     $nonces = getNonces();
 
     $req = [
-        "merchantId" => $merchant['ID'],
-        "merchantKey" => $merchant['KEY'], // don't include the Merchant Key in the JavaScript initialization!
+        "merchantId" => $merchant['[Merchant ID]'],
+        "merchantKey" => $merchant['[Merchant Key]'], // don't include the Merchant Key in the JavaScript initialization!
         "requestType" => "payment",
         "orderNumber" => "Invoice" . rand(0, 1000),
         "amount" => $request['amount'],
@@ -64,9 +64,9 @@
     function($MAC, $UI, $) {
         $MAC.doBusiness(); 
         $UI.Initialize({
-            clientId: "<?php echo $developer['ID']; ?>",
+            clientId: "[Client ID]",
             postbackUrl: "<?php echo $req['postbackUrl']; ?>",
-            merchantId: "<?php echo $req['merchantId']; ?>",
+            merchantId: "[Merchant ID]",
             authKey: "<?php echo $authKey; ?>",
             salt: "<?php echo $req['salt']; ?>",
             requestType: "<?php echo $req['requestType']; ?>",

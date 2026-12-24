@@ -4,8 +4,8 @@
     // for the vault request:
     $vault_nonces = getNonces();
     $vault_req = [
-        "merchantId" => $merchant['ID'],
-        "merchantKey" => $merchant['KEY'], // don't include the Merchant Key in the JavaScript initialization!
+        "merchantId" => $merchant['[Merchant ID]'],
+        "merchantKey" => $merchant['[Merchant Key]'], // don't include the Merchant Key in the JavaScript initialization!
         "requestType" => "vault",
         "orderNumber" => "Invoice" . rand(0, 1000),
         "salt" => $vault_nonces['salt'],
@@ -29,9 +29,9 @@
     PayJS(['PayJS/Request', 'PayJS/Response', 'PayJS/Core', 'PayJS/UI', 'jquery'],
     function($REQ, $RESP, $CORE, $UI, $) {
         $UI.Initialize({
-            clientId: "<?php echo $developer['ID']; ?>",
+            clientId: "[Client ID]",
             postbackUrl: "<?php echo $vault_req['postbackUrl']; ?>",
-            merchantId: "<?php echo $vault_req['merchantId']; ?>",
+            merchantId: "[Merchant ID]",
             authKey: "<?php echo $vault_authKey; ?>",
             salt: "<?php echo $vault_req['salt']; ?>",
             requestType: "<?php echo $vault_req['requestType']; ?>",

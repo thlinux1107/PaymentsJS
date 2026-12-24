@@ -34,9 +34,9 @@
     PayJS(['PayJS/Request', 'PayJS/Response', 'PayJS/Core', 'PayJS/UI', 'jquery'],
     function($REQ, $RESP, $CORE, $UI, $) {
         $UI.Initialize({
-            clientId: "@Shared.DeveloperID",
+            clientId: "[Client ID]",
             postbackUrl: "@vault_request.postbackUrl",
-            merchantId: "@vault_request.merchantId",
+            merchantId: "[Merchant ID]",
             authKey: "@vault_AuthKey",
             salt: "@vault_request.salt",
             requestType: "@vault_request.requestType",

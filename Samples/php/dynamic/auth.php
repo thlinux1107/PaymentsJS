@@ -6,8 +6,8 @@
     $amount = $_GET["amount"];
     
     $req = [
-        "merchantId" => $merchant['ID'],
-        "merchantKey" => $merchant['KEY'], // don't include the Merchant Key in the JavaScript initialization!
+        "merchantId" => $merchant['[Merchant ID]'],
+        "merchantKey" => $merchant['[Merchant Key]'], // don't include the Merchant Key in the JavaScript initialization!
         "requestType" => "payment",
         "orderNumber" => "Invoice" . rand(0, 1000),
         "amount" => $amount,
@@ -22,7 +22,7 @@
     "authKey": "<?php echo $authKey; ?>",
     "invoice": "<?php echo $req['orderNumber']; ?>",
     "salt": "<?php echo $req['salt']; ?>",
-    "merch": "<?php echo $req['merchantId']; ?>",
-    "clientId": "<?php echo $developer['ID'] ?>",
+    "merch": "[Merchant ID]",
+    "clientId": "[Client ID]",
     "postback": "<?php echo $req['postbackUrl']; ?>"
 }
