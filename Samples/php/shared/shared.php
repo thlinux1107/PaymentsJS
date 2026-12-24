@@ -8,8 +8,8 @@
     
     // sign up at https://developer.sagepayments.com/ to get your own dev creds
     $developer = [
-        "ID" => "7SMmEF02WyC7H5TSdG1KssOQlwOOCagb",
-        "KEY" => "wtC5Ns0jbtiNA8sP"
+        "ID" => "[Client ID]",
+        "KEY" => "[Client Secret]"
     ];
     
     $request = [
